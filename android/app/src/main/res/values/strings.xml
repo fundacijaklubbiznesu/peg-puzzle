@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Peg Puzzle</string>
+
+    <string name="brand_title">PEGPUZZLE</string>
+    <string name="brand_subtitle">ROUTE THE TOKEN</string>
+    <string name="loading">LOADING</string>
+
+    <string name="cta_play">PLAY</string>
+    <string name="cta_drop">DROP</string>
+    <string name="cta_drop_again">DROP AGAIN</string>
+    <string name="cta_next_stage">NEXT STAGE</string>
+    <string name="cta_reset">RESET</string>
+    <string name="cta_menu">MENU</string>
+    <string name="cta_levels">LEVELS</string>
+    <string name="cta_tutorial">TUTORIAL</string>
+    <string name="cta_collection">COLLECTION</string>
+    <string name="cta_missions">MISSIONS</string>
+    <string name="cta_settings">SETTINGS</string>
+    <string name="cta_next">NEXT</string>
+    <string name="cta_back">BACK</string>
+    <string name="cta_done">DONE</string>
+    <string name="cta_resume">RESUME</string>
+    <string name="cta_cancel">CANCEL</string>
+    <string name="cta_equip">EQUIP</string>
+    <string name="cta_equipped">EQUIPPED</string>
+    <string name="cta_unlock">UNLOCK</string>
+    <string name="cta_claim">CLAIM</string>
+    <string name="cta_claimed">CLAIMED</string>
+
+    <string name="menu_hint">BUILD THE ROUTE, THEN RELEASE</string>
+    <string name="menu_first_run">CLEAR A STAGE TO EARN BOLTS</string>
+    <string name="stat_best_bolts">BOLTS</string>
+    <string name="stat_cleared">CLEARED</string>
+    <string name="stat_chips">CHIPS</string>
+    <string name="stat_switches_left">SWITCHES LEFT</string>
+    <string name="stat_bounces">BOUNCES</string>
+
+    <string name="stage_label">STAGE %1$02d</string>
+    <string name="goal_bin">GOAL BIN %1$d</string>
+    <string name="goal_tag">GOAL</string>
+    <string name="drop_lane">ENTRY LANE</string>
+    <string name="game_hint">TAP A PEG TO TURN IT</string>
+    <string name="fraction">%1$d/%2$d</string>
+    <string name="plus_value">+%1$d</string>
+    <string name="wallet_total">CHIPS %1$d</string>
+    <string name="best_bolts_value">BEST %1$d/3</string>
+
+    <string name="result_cleared">BIN LOCKED</string>
+    <string name="result_missed">OFF COURSE</string>
+    <string name="result_jammed">TOKEN JAMMED</string>
+
+    <string name="level_map_title">LEVEL MAP</string>
+    <string name="level_map_hint">CLEAR A STAGE TO UNLOCK THE NEXT</string>
+
+    <string name="tutorial_title">TUTORIAL</string>
+    <string name="tutorial_title_1">TAP TO TURN A PEG</string>
+    <string name="tutorial_body_1">Each tap cycles a peg through empty, left, right and flip. Every tap spends one switch.</string>
+    <string name="tutorial_title_2">WATCH THE DOTTED LINE</string>
+    <string name="tutorial_body_2">The preview shows the exact route the token will take. No luck, only planning.</string>
+    <string name="tutorial_title_3">HIT THE GOAL BIN</string>
+    <string name="tutorial_body_3">Land in the glowing bin to clear the stage, and grab chips on the way down.</string>
+    <string name="tutorial_title_4">SPEND LESS, EARN MORE</string>
+    <string name="tutorial_body_4">A clear gives one bolt, all chips give a second, a leftover switch gives a third.</string>
+
+    <string name="collection_title">COLLECTION</string>
+    <string name="skin_plasma">PLASMA</string>
+    <string name="skin_amber">AMBER</string>
+    <string name="skin_frost">FROST</string>
+    <string name="skin_volt">VOLT</string>
+    <string name="skin_ember">EMBER</string>
+    <string name="skin_void">VOID</string>
+
+    <string name="missions_title">MISSIONS</string>
+    <string name="missions_empty">NEW MISSIONS ARRIVE AFTER THE NEXT DROP</string>
+    <string name="mission_chip_hunter">CHIP HUNTER</string>
+    <string name="mission_chip_hunter_brief">Collect chips on the way down.</string>
+    <string name="mission_clean_wiring">CLEAN WIRING</string>
+    <string name="mission_clean_wiring_brief">Clear stages with a switch left over.</string>
+    <string name="mission_wall_artist">WALL ARTIST</string>
+    <string name="mission_wall_artist_brief">Bounce the token off the side walls.</string>
+    <string name="mission_full_marks">FULL MARKS</string>
+    <string name="mission_full_marks_brief">Earn all three bolts on a stage.</string>
+
+    <string name="settings_title">SETTINGS</string>
+    <string name="settings_subtitle">BOARD AND SPEED OPTIONS</string>
+    <string name="settings_note">This game is offline, has no audio and uses fictional chips only.</string>
+    <string name="setting_preview">PATH PREVIEW</string>
+    <string name="setting_preview_body">Draw the dotted route on the board. Turn it off for a free third bolt.</string>
+    <string name="setting_speed">DROP SPEED</string>
+    <string name="setting_speed_body">How fast the token travels from peg to peg.</string>
+    <string name="speed_normal">NORMAL</string>
+    <string name="speed_fast">FAST</string>
+    <string name="setting_contrast">HIGH CONTRAST PEGS</string>
+    <string name="setting_contrast_body">Draw peg glyphs with brighter outlines.</string>
+    <string name="setting_reset">RESET PROGRESS</string>
+    <string name="setting_reset_body">Wipe stages, bolts, chips and skins from this device.</string>
+    <string name="confirm_reset_title">RESET PROGRESS</string>
+    <string name="confirm_reset_body">All stages, bolts, chips and skins will be cleared on this device.</string>
+
+    <string name="pause_title">PAUSED</string>
+    <string name="pause_body">The board is waiting for your next move.</string>
+
+    <string name="peg_empty">open peg</string>
+    <string name="peg_left">left deflector</string>
+    <string name="peg_right">right deflector</string>
+    <string name="peg_flip">flip deflector</string>
+    <string name="peg_boost">boost peg</string>
+    <string name="peg_block">blocked peg</string>
+    <string name="peg_locked">locked %1$s</string>
+
+    <string name="cd_logo">Game emblem</string>
+    <string name="cd_home">Back to menu</string>
+    <string name="cd_pause">Pause the stage</string>
+    <string name="cd_token">Falling token</string>
+    <string name="cd_chip">Chip</string>
+    <string name="cd_bolt">Bolt</string>
+    <string name="cd_goal_bin">Goal bin</string>
+    <string name="cd_peg">Peg node</string>
+
+    <string name="sd_switches_left">%1$d switches left</string>
+    <string name="sd_bolts">%1$d of %2$d bolts</string>
+    <string name="sd_equipped">equipped</string>
+    <string name="sd_not_enough">not enough chips</string>
+    <string name="sd_on">on</string>
+    <string name="sd_off">off</string>
+</resources>
